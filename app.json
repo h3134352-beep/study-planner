@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Study Planner",
+    "slug": "study-planner",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.studyplanner.app",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e0066fc6-c420-4972-8e70-8e088089b500"
+      }
+    }
+  }
+}
